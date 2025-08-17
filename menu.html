@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu</title>
+  <link rel="stylesheet" href="menustyle.css">
+<body>
+  <nav class="navbar">
+        <div class="logo"><img src="https://tse2.mm.bing.net/th/id/OIP.fHo6JxuHlSSRaqE80qVQSAHaHa?pid=ImgDet&w=170&h=170&c=7&dpr=1.3&o=7&rm=3" alt="" class="logo"></div>
+        <div class="menu-toggle" id="mobile-menu">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+        <ul class="nav-links" id="nav-links">
+             <li><a href="menu.html">MENU</a></li>
+            <li><a href="index.html">REWARDS</a></li>
+            <li><a href="giftcards.html">GIFT CARDS</a></li>
+        </ul>
+    </nav>
+  
+    
+    
+    
+
+    <script>
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navLinks = document.getElementById('nav-links');
+        
+        mobileMenu.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
+    
+
+  <nav class="top-nav">
+
+    <a href="" class="active">Menu</a>
+    <a href="Feature.html">Featured</a>
+    <a href="">Previous</a>
+    <a href="">Favorites</a>
+  </nav>
+  <div class="menu-layout">
+    <aside class="sidebar">
+        <div class="sidebar-section">
+            <h2>Drink</h2>
+              <ul>
+                <li><a href="">Hot Coffee</a></li>
+                <li><a href="https://www.starbucks.com/menu/product/2124867/hot">Cold Coffee</a></li>
+                <li><a href="hottea.html">Hot tea</a></li>
+                <li><a href="">Cold Tea</a></li>
+                <li><a href="">Refreshers</a></li>
+                <li><a href="">Frappuccino</a></li>
+                <li><a href="">Hot Chocolate</a></li>
+                <li><a href="">Bottled Beverage</a></li>
+              </ul>  
+        </div>
+        <div class="sidebar-section">
+            <h2>Food</h2>
+            <li><a href="">Breakfast</a></li>
+            <li><a href="">Bakery</a></li>
+            <li><a href="">Treats</a></li>
+            <li><a href="">Lunch</a></li>
+            <li><a href="">Snacks</a></li>
+        </div>
+        <div class="sidebar-section">
+            <h2>At Home Coffee</h2>
+            <li><a href="">Whole Bean</a></li>
+            <li><a href="">VIA® Instant</a></li>
+            <li><a href="">Shopping Bag</a></li>
+        </div>
+    </aside>
+    <main class="main-content">
+        <h1>Menu</h1>
+        <h2>Drink</h2>
+        <hr>
+        <div class="menu-grid">
+            <div class="menu-item" id="hot-coffee">
+                <img src="https://globalassets.starbucks.com/digitalassets/products/bev/BrownSugarOatmilkCortado.jpg?impolicy=1by1_wide_topcrop_630&crop=180,360,1440,1440&wid=630&hei=630&qlt=85" alt="" class="menu-img">
+                <span class="menu-name">Hot Coffee</span>
+            </div>
+            <div class="menu-item" id="cold-coffee">
+                <img src="https://globalassets.starbucks.com/digitalassets/products/bev/RaspberryCreamColdBrew.jpg?impolicy=1by1_wide_topcrop_630&crop=180,360,1440,1440&wid=630&hei=630&qlt=85" alt="" class="menu-img">
+                <span class="menu-name">Cold Coffee</span>
+            </div>
+            <div class="menu-item" id="Hot Tea">
+                <img src="https://globalassets.starbucks.com/digitalassets/products/bev/SBX20211115_MatchaTeaLatte.jpg?impolicy=1by1_wide_topcrop_630&crop=180,360,1440,1440&wid=630&hei=630&qlt=85" alt="" class="menu-img">
+                <span class="menu-name">Hot Tea</span>
+            </div>
+            <div class="menu-item" id="Cold Tea">
+                <img src="https://globalassets.starbucks.com/digitalassets/products/bev/IcedMatchaTeaLatte.jpg?impolicy=1by1_wide_topcrop_630&crop=180,360,1440,1440&wid=630&hei=630&qlt=85" alt="" class="menu-img">
+                <span class="menu-name">Cold Tea</span>
+            </div>
+            <div class="menu-item" id="refreshers">
+                <img src="https://globalassets.starbucks.com/digitalassets/products/bev/SBX20211210_StrawberryAcaiLemonadeRefreshers.jpg?impolicy=1by1_wide_topcrop_630&crop=180,360,1440,1440&wid=630&hei=630&qlt=85" alt="" class="menu-img">
+                <span class="menu-name">Refreshers</span>
+            </div>
+            <div class="menu-item" id="frappuccino">
+                <img src="https://globalassets.starbucks.com/digitalassets/products/bev/SBX20211210_CaramelRibbonCrunchFrapp.jpg?impolicy=1by1_wide_topcrop_630&crop=180,360,1440,1440&wid=630&hei=630&qlt=85" alt="" class="menu-img">
+                <span class="menu-name">frappuccino</span>
+            </div>
+            <div class="menu-item" id="hot-chocolate">
+                <img src="https://globalassets.starbucks.com/digitalassets/products/bev/HotChocolate.jpg?impolicy=1by1_wide_topcrop_630&crop=180,360,1440,1440&wid=630&hei=630&qlt=85" alt="" class="menu-img">
+                <span class="menu-name">Hot Chocolate</span>
+            </div>
+            <div class="menu-item" id="Bottled">
+                <img src="https://globalassets.starbucks.com/digitalassets/products/bev/SpindriftLemon.jpg?impolicy=1by1_medium_630&crop=351,351,1098,1098&wid=630&hei=630&qlt=85" alt="" class="menu-img">
+                <span class="menu-name">Bottled Beverage</span>
+            </div>
+        </div>
+        <br>
+        <main class="main-content">
+          <h2>Food</h2>
+          <hr>
+          <div class="menu-grid">
+              <div class="menu-item" id="Breakfast">
+                <img src="https://globalassets.starbucks.com/digitalassets/products/food/EggPestoMozzarellaSandwich.jpg?impolicy=1by1_medium_630&crop=351,351,1098,1098&wid=630&hei=630&qlt=85" alt="" class="menu-img">
+                <span class="menu-name">Breakfast</span>
+            </div>
+            <div class="menu-item" id="Barkery">
+                <img src="https://globalassets.starbucks.com/digitalassets/products/food/SBX20210915_Croissant-onGreen.jpg?impolicy=1by1_medium_630&crop=351,351,1098,1098&wid=630&hei=630&qlt=85" alt="" class="menu-img">
+                <span class="menu-name">Barkery</span>
+            </div>
+            <div class="menu-item" id="treats">
+                <img src="https://globalassets.starbucks.com/digitalassets/products/food/SBX20181129_BirthdayCakePop.jpg?impolicy=1by1_medium_630&crop=351,351,1098,1098&wid=630&hei=630&qlt=85/Image/BirthdayCakePop.jpg" alt="" class="menu-img">
+                <span class="menu-name">Treats</span>
+            </div>
+            <div class="menu-item" id="Lunch">
+                <img src="https://globalassets.starbucks.com/digitalassets/products/food/SBX20220207_GrilledCheeseOnSourdough_US.jpg?impolicy=1by1_medium_630&crop=351,351,1098,1098&wid=630&hei=630&qlt=85" alt="" class="menu-img">
+                <span class="menu-name">Lunch</span>
+            </div>
+            <div class="menu-item" id="Snacks">
+              <img src="https://globalassets.starbucks.com/digitalassets/products/food/AllInBarVanillaHoneyAlmonds.jpg?impolicy=1by1_medium_630&crop=351,351,1098,1098&wid=630&hei=630&qlt=85" alt="" class="menu-img">
+                <span class="menu-name">Snacks</span>
+            </div>
+          </div>
+        </main>
+        <br>
+        <main class="main-content">
+          <h2>At Home Coffee</h2>
+          <hr>
+          <div class="menu-grid">
+              <div class="menu-item" id="Whole Bean">
+                <img src="https://cloudassets.starbucks.com/is/image/sbuxcorp/SunDriedEthiopiaOromiaWestArsi-US-WBReserve?impolicy=1by1_medium_630&crop=351,351,1098,1098&wid=630&hei=630&qlt=85" alt="" class="menu-img">
+                <span class="menu-name">Whole Bean</span>
+            </div>
+            <div class="menu-item" id="Viaintant">
+                <img src="https://globalassets.starbucks.com/digitalassets/products/at-home/SBX20190715_ViaInstantSweetenedIcedCoffee.jpg?impolicy=1by1_medium_630&crop=351,351,1098,1098&wid=630&hei=630&qlt=85" alt="" class="menu-img">
+                <span class="menu-name"> VIA® Instant</span>
+            </div>
+            <div class="menu-item" id="treats">
+                <img src="https://globalassets.starbucks.com/digitalassets/products/merch/SBX20210405_SirenShopperBag.jpg?impolicy=1by1_medium_630&crop=351,351,1098,1098&wid=630&hei=630&qlt=85" alt="" class="menu-img">
+                <span class="menu-name">Shopping Bag</span>
+            </div>
+        </main>
+    </main>
+  </div>
+
+</body>
+</header>
+<hr>
+ <footer class="footer-nav">
+  <div class="footer-link">
+    <div class="footer-col">
+        <h4>About us</h4>
+        <ul>
+         <li><a href="#">Our Company</a></li>
+          <li><a href="#">Our Coffee</a></li>
+          <li><a href="#">About Starbucks</a></li>
+          <li><a href="#">Starbucks Archive</a></li>
+          <li><a href="#">Investor Relations</a></li>
+          <li><a href="#">Customer Service</a></li>
+          <li><a href="#">Contact Us</a></li>
+          </ul>
+    </div>
+    <div class="footer-col">
+        <h4>Careers</h4>
+      <ul>
+        <li><a href="#">Culture and Values</a></li>
+        <li><a href="#">Belonging at Starbucks</a></li>
+        <li><a href="#">College Achievement Plan</a></li>
+        <li><a href="#">Alumni Community</a></li>
+        <li><a href="#">U.S. Careers</a></li>
+        <li><a href="#">International Careers</a></li>
+      </ul> 
+    </div>
+    <div class="footer-col">
+      <h4>Social Impact</h4>
+      <ul>
+        <li><a href="#">Communities</a></li>
+        <li><a href="#"><strong>Starbucks Foundation</strong></a></li>
+        <li><a href="#">Sustainability</a></li>
+        <li><a href="#">Environmental and Social Impact Reporting</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+        <h4>For Business</h4>
+      <ul>
+        <li><a href="#">Landlord Support Center</a></li>
+        <li><a href="#">Suppliers</a></li>
+        <li><a href="#">Corporate Gift Card Sales</a></li>
+        <li><a href="#">Office and Foodservice Coffee</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+        <h4>Order and Pick up</h4>
+      <ul>
+        <li><a href="#">Order on the App</a></li>
+        <li><a href="#">Order on the Web</a></li>
+        <li><a href="#">Delivery</a></li>
+        <li><a href="#">Order and Pick Up Options</a></li>
+        <li><a href="#">Explore and Find Coffee for Home</a></li>
+      </ul>
+    </div>
+
+  </div>
+  <hr>
+<div class="footer-social">
+     <a href="#" aria-label="Spotify"><span class="footer-icon">🎵</span></a>
+    <a href="#" aria-label="Facebook"><span class="footer-icon">📘</span></a>
+    <a href="#" aria-label="Pinterest"><span class="footer-icon">📌</span></a>
+    <a href="#" aria-label="Instagram"><span class="footer-icon">📸</span></a>
+    <a href="#" aria-label="YouTube"><span class="footer-icon">▶️</span></a>
+    <a href="#" aria-label="X"><span class="footer-icon">𝕏</span></a>
+</div>
+<div class="Rule">
+    <ul>
+      <li><a href="">Privacy</a></li>
+      <li><a href="">Consumer Health Privacy Notice</a></li>
+      <li><a href="">Term of use</a></li>
+      <li><a href="">Do NOt Sheare My Personal Information</a></li>
+      <li><a href="">CA Supply Chain act</a></li>
+      <li><a href="">Acessibility</a></li>
+      <li><a href="">Cookie Preferences</a></li>
+    </ul>
+</div>
+</footer>
